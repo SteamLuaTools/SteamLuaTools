@@ -1,0 +1,6 @@
+{
+  "name": "SteamLuaTools",
+  "version": "1.0.2",
+  "target_ui": ["desktop", "steam-deck"],
+  "autoload_entry": "plugins/manifest_index.lua"
+}
